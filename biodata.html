@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prajwal MK | Biodata</title>
+  <meta name="description" content="Biodata of Prajwal MK, Computer Science and Engineering student at Bangalore Institute of Technology.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="wrap">
+      <a class="logo" href="index.html">Prajwal MK</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="biodata.html" class="active">Biodata</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <div class="bio-head">
+        <div>
+          <h1 class="section-title">Biodata</h1>
+          <p class="section-sub">Personal and academic details at a glance.</p>
+        </div>
+        <button class="btn btn-primary no-print" id="print" type="button">Print / Save as PDF</button>
+      </div>
+
+      <div class="bio-card">
+        <header class="bio-name">
+          <h2>Prajwal MK</h2>
+          <p>B.E. Computer Science and Engineering student</p>
+        </header>
+
+        <section class="bio-sec">
+          <h3>Personal details</h3>
+          <dl class="bio-table">
+            <div><dt>Full name</dt><dd>Prajwal MK</dd></div>
+            <div><dt>Location</dt><dd>Bengaluru, India</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:mk18.edu@gmail.com">mk18.edu@gmail.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+919663362808">+91 96633 62808</a></dd></div>
+            <!-- Add more rows here in the same format, for example:
+            <div><dt>Date of birth</dt><dd>DD Month YYYY</dd></div>
+            <div><dt>Languages known</dt><dd>English, Kannada</dd></div>
+            <div><dt>Hobbies</dt><dd>...</dd></div>
+            -->
+          </dl>
+        </section>
+
+        <section class="bio-sec">
+          <h3>Education</h3>
+          <dl class="bio-table">
+            <div><dt>Degree</dt><dd>B.E. Computer Science and Engineering</dd></div>
+            <div><dt>College</dt><dd>Bangalore Institute of Technology, Bangalore</dd></div>
+            <div><dt>CGPA</dt><dd>8.3</dd></div>
+          </dl>
+        </section>
+
+        <section class="bio-sec">
+          <h3>Skills</h3>
+          <dl class="bio-table">
+            <div><dt>Languages</dt><dd>C, Python, Java, SQL</dd></div>
+            <div><dt>Web</dt><dd>HTML, CSS, JavaScript</dd></div>
+            <div><dt>Tools</dt><dd>Git, GitHub, VS Code</dd></div>
+          </dl>
+        </section>
+
+        <section class="bio-sec">
+          <h3>Projects</h3>
+          <dl class="bio-table">
+            <div><dt>To-Do List App</dt><dd>HTML, CSS, JavaScript</dd></div>
+            <div><dt>Student Record System</dt><dd>Python, file handling</dd></div>
+            <div><dt>Simple Calculator</dt><dd>HTML, CSS, JavaScript</dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Prajwal MK · Bengaluru, India</span>
+      <span>Computer Science and Engineering, BIT</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('print').addEventListener('click', function () { window.print(); });
+  </script>
+</body>
+</html>
